@@ -1479,6 +1479,17 @@ const DATA = {
       "reimbursed_date": "2026-10-30",
       "is_fully_reimbursed": true,
       "source": "fund"
+    },
+    {
+      "id": 1795437430925,
+      "category": "其他",
+      "amount": 448,
+      "date": "2026-11-12",
+      "note": "曦总蛋糕",
+      "source": "fund",
+      "reimbursed_amount": 0,
+      "reimbursed_date": "",
+      "is_fully_reimbursed": false
     }
   ]
 };
