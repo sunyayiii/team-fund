@@ -1351,6 +1351,46 @@ const DATA = {
       "amount": 50,
       "date": "2026-10-30",
       "note": ""
+    },
+    {
+      "id": 1795436983576,
+      "category": "进度/分享",
+      "member": "王峰",
+      "amount": 50,
+      "date": "2026-11-13",
+      "note": ""
+    },
+    {
+      "id": 1795437007372,
+      "category": "进度/分享",
+      "member": "肖伶俐",
+      "amount": 50,
+      "date": "2026-11-13",
+      "note": ""
+    },
+    {
+      "id": 1795437024657,
+      "category": "进度/分享",
+      "member": "毛宇君",
+      "amount": 50,
+      "date": "2026-11-20",
+      "note": ""
+    },
+    {
+      "id": 1795437073540,
+      "category": "进度/分享",
+      "member": "陈实",
+      "amount": 50,
+      "date": "2026-11-13",
+      "note": ""
+    },
+    {
+      "id": 1795437166474,
+      "category": "会议迟到",
+      "member": "曦总",
+      "amount": 100,
+      "date": "2026-11-16",
+      "note": ""
     }
   ],
   "expense_records": [
