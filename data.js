@@ -61,7 +61,7 @@ const DATA = {
   ],
   "settings": {
     "admin_password": "admin",
-    "company_balance": 4951.48
+    "company_balance": 5951.48
   },
   "income_records": [
     {
